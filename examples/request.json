@@ -1,0 +1,35 @@
+{
+  "assets": [
+    "A",
+    "B"
+  ],
+  "expected_returns": [
+    "0",
+    "0"
+  ],
+  "covariance": [
+    [
+      ".04",
+      "0"
+    ],
+    [
+      "0",
+      ".09"
+    ]
+  ],
+  "lower_bounds": [
+    "0",
+    "0"
+  ],
+  "upper_bounds": [
+    "1",
+    "1"
+  ],
+  "risk_aversion": "1",
+  "target_return": null,
+  "current_weights": [
+    ".5",
+    ".5"
+  ],
+  "max_turnover": "2"
+}
